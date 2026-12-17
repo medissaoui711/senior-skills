@@ -5,7 +5,7 @@ description: Test-driven development using confirmed public seams and focused re
 
 # Test-Driven Development
 
-TDD is a disciplined red → green cycle that produces durable tests of externally observable behavior. This skill guides implementation only when the user has explicitly authorized the implementation task. A request to inspect, diagnose, explain, or review does not authorize production-code changes.
+TDD is a disciplined red → green cycle that produces durable tests of externally observable behavior. This skill guides an authorized implementation agent through **Red → Green → Refactor** only when the user has explicitly authorized the bounded implementation task. A request to inspect, diagnose, explain, or review does not authorize production-code changes.
 
 When exploring an available codebase, consult its domain glossary (if present) and relevant ADRs. Use the project's established terminology and constraints; do not invent repository conventions.
 
@@ -42,15 +42,25 @@ If the interface shape itself is uncertain, consult **codebase-design** for modu
 - **Horizontal slicing:** writing a large suite of imagined tests before implementation. Prefer vertical slices so each cycle incorporates what the previous cycle taught.
 - **Speculative coverage:** adding tests for unapproved features or hypothetical future behavior.
 
-## Red → Green cycle
+## Red → Green → Refactor
 
 1. **Confirm authorization and scope.** Verify that implementation is explicitly authorized and identify the bounded task. Diagnosis or review authorization alone is insufficient.
 2. **Confirm seams.** Present the proposed public seams and their coverage limits; wait for user confirmation before writing tests.
 3. **Red:** write one focused test for one behavior at one confirmed seam. Run it and capture evidence that it fails for the intended missing or incorrect behavior. Do not manufacture a red result by introducing unrelated breakage.
 4. **Green:** implement only the minimum change needed to satisfy that test. Do not anticipate future tests or add speculative features.
 5. **Repeat vertically:** one seam, one behavior, one test, one minimal implementation per cycle. Keep each slice demonstrable.
-6. **Review and refactor:** refactoring is outside the red-green implementation cycle. Perform it as a separately visible review-stage activity, within the authorized scope, and use the repository's **code-reviewer** skill as a review handoff where appropriate.
-7. **Report:** distinguish tests proposed, written, run, and passed. Never claim execution or success without actual command/CI evidence.
+6. **Refactor:** after the relevant tests are green, make only authorized, behavior-preserving structural improvements. Keep refactoring distinguishable from the red-green implementation cycles and run relevant tests afterward.
+7. **Prepare the review handoff:** provide the scope, diffs, design context, test commands, actual execution results, and known limitations to a separate independent reviewer.
+8. **Report:** distinguish tests proposed, written, run, and passed. Never claim execution or success without actual command/CI evidence.
+
+## Separation of implementation, review, and acceptance
+
+- The implementation agent/author may explain and hand off their changes, but **must not independently review, approve, certify, or declare their own changes accepted**.
+- Review must be performed by a separate independent reviewer who did not author the implementation under review.
+- The independent reviewer inspects the available code, diffs, design context, and evidence, and records findings independently. The reviewer does not implement code or write/modify tests on behalf of the development team.
+- The **Independent Technical Review Board (ITRB)** retains formal technical review and acceptance authority. A skill handoff, implementation report, automated check, or independent reviewer's comments do not substitute for ITRB's formal decision.
+- If test execution evidence is missing, unavailable, or incomplete, report that as an explicit limitation. Its absence does **not** prevent the independent reviewer from statically reviewing available source code and diffs; the reviewer must distinguish static observations from unverified runtime behavior.
+- Never describe implementation completion, test status, independent review, or ITRB acceptance as interchangeable states.
 
 ## Authorization boundaries
 
