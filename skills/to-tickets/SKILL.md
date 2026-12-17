@@ -1,7 +1,6 @@
 ---
 name: to-tickets
 description: Turn an approved plan, specification, or conversation into a reviewable set of vertical-slice ticket proposals with blockers and dependencies.
-disable-model-invocation: true
 ---
 
 # To Tickets

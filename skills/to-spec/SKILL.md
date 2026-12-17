@@ -1,7 +1,6 @@
 ---
 name: to-spec
 description: Synthesize conversation and available repository context into a structured technical specification draft for user review.
-disable-model-invocation: true
 ---
 
 # To Spec
