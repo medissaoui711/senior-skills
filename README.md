@@ -1,6 +1,6 @@
 # Senior Skills
 
-18 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
+20 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
 
 ## السلاسل الحالية
 - **البيع:** customer-research ← mvp-builder ← pricing-strategist ← offer-builder ← product-description-writer ← landing-page-builder ← meta-ads-copywriter ← follow-up-writer ← analytics-decision
@@ -42,6 +42,12 @@
 | [grill-with-docs](skills/grill-with-docs/SKILL.md) | ربط الاستكشاف بتوثيق المصطلحات والقرارات المعمارية المعتمدة |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | توحيد لغة المجال واختبار المفاهيم وتوثيق القرارات المهمة |
 | [codebase-design](skills/codebase-design/SKILL.md) | تصميم وحدات عميقة وواجهات صغيرة وفواصل قابلة للاختبار |
+
+### مهارات الهندسة — WP2
+| المهارة | ماذا تفعل |
+|---|---|
+| [to-spec](skills/to-spec/SKILL.md) | صياغة مسودة مواصفات تقنية من سياق المحادثة والمستودع لمراجعة المستخدم |
+| [to-tickets](skills/to-tickets/SKILL.md) | تحويل خطة أو مواصفات معتمدة إلى مقترح تذاكر عمودية مع التبعيات للمراجعة |
 
 ## التثبيت
 ### Claude Code
