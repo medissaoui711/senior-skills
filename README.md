@@ -25,4 +25,4 @@ skills/<skill-name>/TEMPLATE-*.md
 reels-editor-template/
 scripts/validate_skills.py
 ```
-# senior-skills
+
