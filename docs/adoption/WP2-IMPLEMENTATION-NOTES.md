@@ -55,7 +55,7 @@ No WP1 implementation notes, existing Sales/Content/Code Reviewer skills, CI wor
 
 ## Validation status
 
-- **Structural validation:** Not yet established at the time these notes were authored. The existing repository validation workflow may provide structural evidence after this commit; its actual run and result must be recorded from GitHub Actions rather than assumed.
+- **Structural validation:** Passed through the existing GitHub Actions workflow (`Validate Skills`), run #15 for commit `58e54c45698d4aa8e4b105affedbb51a82075093` (Python 3.12.16; `python scripts/validate_skills.py` completed successfully). This records the repository's structural validator result only.
 - **Behavioral validation:** Not established; no behavioral test evidence is recorded here.
 - **Security and prompt-injection validation:** Not established; no security or prompt-injection test evidence is recorded here.
 - **Runtime compatibility validation:** Not established; no runtime compatibility test evidence is recorded here.
