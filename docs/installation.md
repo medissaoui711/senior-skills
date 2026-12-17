@@ -1,7 +1,23 @@
 # Installation
 
-Claude Code: copy skills/* to .claude/skills/
+Each skill is a self-contained directory under `skills/`. Copy the skill directories you want to use; do not replace or delete the destination folder wholesale.
 
-Codex: copy skills/* to .codex/skills/
+## Claude Code
 
-Delete old folder and replace with new one. No version numbers in skill names.
+Copy selected skill directories from `skills/` into `.claude/skills/` in your project. Preserve skills already installed there.
+
+## Codex
+
+Copy selected skill directories from `skills/` into `.codex/skills/` in your project. Preserve skills already installed there.
+
+## claude.ai
+
+Upload one skill directory as a ZIP through the product's skill settings, following the current interface instructions.
+
+## Supporting files
+
+Keep each skill's `SKILL.md` and any companion Markdown files together in the same skill directory. Relative links between those files must remain intact.
+
+## Updates
+
+When updating a skill, compare the incoming directory with the installed version first. Merge intentional changes; do not delete unrelated skills or local customizations. No version numbers are used in skill directory names.

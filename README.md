@@ -1,8 +1,8 @@
 # Senior Skills
 
-14 مهارة Senior لـ Claude و Codex. نفس ملف SKILL.md يعمل في الاثنين، يختلف مكان الحفظ فقط.
+18 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
 
-## السلسلتان
+## السلاسل الحالية
 - **البيع:** customer-research ← mvp-builder ← pricing-strategist ← offer-builder ← product-description-writer ← landing-page-builder ← meta-ads-copywriter ← follow-up-writer ← analytics-decision
 - **المحتوى:** title-writer + thumbnail-maker + reels-editor + repurpose-content
 - **الكود:** code-reviewer
@@ -12,13 +12,13 @@
 ### سلسلة البيع
 | المهارة | ماذا تفعل |
 |---|---|
-| [customer-research](skills/customer-research/SKILL.md) | صوت العميل الحقيقي من التعليقات والمراجعات والرسائل، وتحويله إلى خريطة رسائل |
-| [mvp-builder](skills/mvp-builder/SKILL.md) | تحويل فكرة إلى منتج أولي قابل للاختبار في يوم واحد دون إفراط في البناء |
+| [customer-research](skills/customer-research/SKILL.md) | صوت العميل الحقيقي من التعليقات والمراجعات والرسائل، وتحويلها إلى خريطة رسائل |
+| [mvp-builder](skills/mvp-builder/SKILL.md) | تحويل فكرة إلى منتج أولي قابل للاختبار دون إفراط في البناء |
 | [pricing-strategist](skills/pricing-strategist/SKILL.md) | تسعير المنتج أو الخدمة على أساس القيمة، بثلاث باقات وقواعد خصم |
 | [offer-builder](skills/offer-builder/SKILL.md) | بناء عرض كامل: نتيجة ومكافآت وضمان حقيقي وسبب صادق للشراء الآن |
 | [product-description-writer](skills/product-description-writer/SKILL.md) | وصف منتج أو خدمة يبيع بالفوائد لا بالمواصفات |
 | [landing-page-builder](skills/landing-page-builder/SKILL.md) | تخطيط وكتابة ومراجعة صفحة هبوط تحوّل الزائر إلى عميل |
-| [meta-ads-copywriter](skills/meta-ads-copywriter/SKILL.md) | إعلانات فيسبوك وإنستغرام تحوّل، مع خطة اختبار للزوايا والخطافات |
+| [meta-ads-copywriter](skills/meta-ads-copywriter/SKILL.md) | إعلانات فيسبوك وإنستغرام مع خطة اختبار للزوايا والخطافات |
 | [follow-up-writer](skills/follow-up-writer/SKILL.md) | رسائل متابعة تبيع دون إزعاج، عبر واتساب والبريد |
 | [analytics-decision](skills/analytics-decision/SKILL.md) | قرار بالأرقام: تكبير أو انتظار أو إيقاف، بعتبات محددة قبل الاختبار |
 
@@ -26,30 +26,39 @@
 | المهارة | ماذا تفعل |
 |---|---|
 | [title-writer](skills/title-writer/SKILL.md) | عناوين فيديو تجذب النقر وتعمل مع الصورة المصغرة كوحدة واحدة |
-| [thumbnail-maker](skills/thumbnail-maker/SKILL.md) | تصميم ونقد واختبار صور مصغرة ليوتيوب تكسب النقرة |
+| [thumbnail-maker](skills/thumbnail-maker/SKILL.md) | تصميم ونقد واختبار صور مصغرة ليوتيوب |
 | [reels-editor](skills/reels-editor/SKILL.md) | مونتاج ريلز عمودي قصير في CapCut بسير عمل قابل للتكرار |
-| [repurpose-content](skills/repurpose-content/SKILL.md) | تحويل فيديو أو منشور واحد قوي إلى محتوى أصيل لكل منصة |
+| [repurpose-content](skills/repurpose-content/SKILL.md) | تحويل محتوى واحد إلى محتوى أصيل لكل منصة |
 
-### الكود
+### مهارة مراجعة الكود
 | المهارة | ماذا تفعل |
 |---|---|
-| [code-reviewer](skills/code-reviewer/SKILL.md) | مراجعة كود كتبه ذكاء اصطناعي واكتشاف أخطائه قبل الدمج |
+| [code-reviewer](skills/code-reviewer/SKILL.md) | مراجعة كود كتبه الذكاء الاصطناعي واكتشاف أخطائه قبل الدمج |
+
+### مهارات الهندسة — WP1
+| المهارة | ماذا تفعل |
+|---|---|
+| [grilling](skills/grilling/SKILL.md) | مقابلة منظمة لاكتشاف القرارات والافتراضات قبل التنفيذ |
+| [grill-with-docs](skills/grill-with-docs/SKILL.md) | ربط الاستكشاف بتوثيق المصطلحات والقرارات المعمارية المعتمدة |
+| [domain-modeling](skills/domain-modeling/SKILL.md) | توحيد لغة المجال واختبار المفاهيم وتوثيق القرارات المهمة |
+| [codebase-design](skills/codebase-design/SKILL.md) | تصميم وحدات عميقة وواجهات صغيرة وفواصل قابلة للاختبار |
 
 ## التثبيت
 ### Claude Code
 انسخ مجلدات المهارات من `skills/` إلى `.claude/skills/` في مشروعك.
 ### Codex
-انسخها إلى `.codex/skills/`.
+انسخ مجلدات المهارات من `skills/` إلى `.codex/skills/`.
 ### claude.ai
-ارفع مجلد مهارة واحدة كـ ZIP من الإعدادات.
+ارفع مجلد المهارة المطلوبة كـ ZIP من الإعدادات.
 
-## قاعدة كل المهارات
-القالب أداة، ليست بوابة. ابدأ من ما يرسله المستخدم. لا تخترع أرقاماً أو شهادات.
+## قواعد الاستخدام
+- القالب أداة وليس بوابة. ابدأ من ما يرسله المستخدم، ولا تخترع أرقاماً أو شهادات.
+- مهارات الاستكشاف والتصميم لا تنفذ تغييرات دائمة قبل موافقة المستخدم.
+- وجود مهارة في المستودع لا يعني أن بيئة التشغيل تدعم كل تكامل أو استدعاء لوكيل فرعي.
 
 ## البنية
 ```
 skills/<skill-name>/SKILL.md
-skills/<skill-name>/TEMPLATE-*.md
-reels-editor-template/
+skills/<skill-name>/<supporting-files>.md
 scripts/validate_skills.py
 ```
