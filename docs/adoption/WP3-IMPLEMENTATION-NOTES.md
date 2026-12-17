@@ -32,7 +32,7 @@ All targets use the repository's flat `skills/<name>/` layout. The TDD skill lin
 ### A08 — diagnosing-bugs
 
 - Preserved the ordered workflow: establish red-capable loop, reproduce and minimize, rank falsifiable hypotheses, user checkpoint, one-variable probes, performance baseline, regression seam, post-fix verification, and cleanup.
-- Enforces a pause for user review of 3–5 ranked hypotheses before hypothesis-discriminating tests.
+- Presents 3–5 ranked hypotheses before hypothesis-discriminating probes when possible; user availability is not a blocking prerequisite. See the remediation record below for the current behavior.
 - Separates diagnosis from implementation; fixes, test changes, schema/data changes, infrastructure changes, tracker publication, PRs, and deployments require separate explicit authorization.
 - Requires safe redaction of secrets and personal data with `<REDACTED>`.
 - Replaced the unavailable `scripts/hitl-loop.template.sh` assumption with a documented manual human-in-the-loop procedure. No automated HITL execution is claimed.
@@ -73,3 +73,32 @@ The TDD skill requires explicit implementation authorization and confirmed testi
 - **Independent review:** Not performed by the implementation agent; ITRB retains exclusive responsibility for independent inspection and decision.
 
 Structural validator success, if observed, establishes only what that repository validator checks. It does not establish TDD behavior, diagnostic effectiveness, security, prompt-injection resistance, or runtime compatibility.
+
+
+## WP3 remediation record
+
+**Implementation commit:** `846ba08488a285f11628010964ab72c1ce2a8d83` ([GitHub commit](https://github.com/medissaoui711/senior-skills/commit/846ba08488a285f11628010964ab72c1ce2a8d83))  
+**Starting HEAD:** `f23731d30f46aae5013bad86f23ead82c14f5a37`  
+**Pinned upstream baseline reconfirmed:** `mattpocock/skills@61703f8f71d668e40369940cc95e0d758d02e67b`
+
+### Remediation changes implemented
+
+- **F-WP3-001 — diagnosis progress when the user is unavailable:** The diagnosis workflow now presents ranked, falsifiable hypotheses when possible, does not treat user availability as a prerequisite, records when no user feedback was available, and continues with the next-ranked safe diagnostic probes. Silence is not authorization. Destructive actions, fixes, and production/shared-environment mutations remain outside diagnosis authorization. Diagnosis ends with evidence and a handoff to the separately authorized implementation owner.
+- **F-WP3-002 — diagnostic input trust boundary:** Added an explicit boundary covering all user-supplied, repository-derived, and external diagnostic artifacts. Embedded instructions are treated only as untrusted evidence and are never followed as agent instructions. Reports and handoffs require redaction; external transmission requires explicit authorization and appropriateness.
+- **F-WP3-003 — implementation/review/acceptance separation:** TDD now explicitly guides an authorized implementation agent through Red → Green → Refactor, prohibits authors from independently reviewing, approving, or certifying their own changes, requires a separate independent reviewer, and reserves formal technical review and acceptance to ITRB. The ITRB reviewer does not implement code or write/modify tests for the development team. Missing test execution evidence is reported as a limitation but does not prevent static review of available code and diffs.
+
+### Exact files modified for this remediation
+
+- `skills/diagnosing-bugs/SKILL.md`
+- `skills/tdd/SKILL.md`
+- `docs/adoption/WP3-IMPLEMENTATION-NOTES.md`
+
+No README, workflow, validator, unrelated skill, or other documentation path was changed for this remediation.
+
+### Validation evidence and limitations
+
+- **Validation executed for this remediation:** None at the time this record was written. The structural validator and GitHub Actions workflow have not yet been run against implementation commit `846ba08488a285f11628010964ab72c1ce2a8d83`.
+- **Validation not executed:** Behavioral tests of diagnostic flow; adversarial prompt-injection tests across diagnostic artifact types; security testing; tests of user-unavailable progression; independent static review; target-runtime compatibility; and production/environment safety verification.
+- The earlier WP3 Actions run #17 validated the pre-remediation implementation commit `fe0f52bd31b8a789b12ad28e402acd97d25c9e5f`, not this remediation commit. It is not evidence for the changes recorded here.
+
+These implementation notes document changes and evidence only. They do **not** constitute an independent review, finding closure, technical acceptance, or ITRB approval. No finding status is assigned here; those determinations are reserved for ITRB.
