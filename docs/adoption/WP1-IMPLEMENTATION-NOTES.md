@@ -3,7 +3,14 @@
 **Repository:** `medissaoui711/senior-skills`  
 **Implementation branch:** `feat/adopt-engineering-skills`  
 **Work package:** WP1 — A01–A04  
-**Status:** Implemented on the branch; validation pending.
+**Status:** Implemented; structural validation passed. Behavioral, security/prompt-injection, and runtime compatibility validation not yet established.
+
+## Validation status
+
+- **Structural validation:** Passed through the existing GitHub Actions workflow (`Validate Skills`) for the WP1 implementation commit.
+- **Behavioral validation:** Not yet established; no behavioral test evidence is recorded.
+- **Security and prompt-injection behavior testing:** Not yet established; no security or prompt-injection test evidence is recorded.
+- **Runtime compatibility testing:** Not yet established; no runtime compatibility test evidence is recorded.
 
 ## Scope mapping
 

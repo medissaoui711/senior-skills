@@ -8,7 +8,7 @@ Copy selected skill directories from `skills/` into `.claude/skills/` in your pr
 
 ## Codex
 
-Copy selected skill directories from `skills/` into `.codex/skills/` in your project. Preserve skills already installed there.
+Copy selected skill directories from `skills/` into `.agents/skills/` in your project. Preserve skills already installed there.
 
 ## claude.ai
 

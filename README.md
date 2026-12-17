@@ -47,7 +47,7 @@
 ### Claude Code
 انسخ مجلدات المهارات من `skills/` إلى `.claude/skills/` في مشروعك.
 ### Codex
-انسخ مجلدات المهارات من `skills/` إلى `.codex/skills/`.
+انسخ مجلدات المهارات من `skills/` إلى `.agents/skills/`.
 ### claude.ai
 ارفع مجلد المهارة المطلوبة كـ ZIP من الإعدادات.
 
