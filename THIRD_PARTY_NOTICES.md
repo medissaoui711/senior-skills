@@ -11,6 +11,16 @@ Adopted and adapted skills:
 - `handoff`: concise transfer, freshness caveats, relevant skill suggestions, artifact references, and redaction; response delivery is default, with file persistence and external transmission gated by explicit authorization.
 - `improve-codebase-architecture`: derived from the upstream architecture-review skill in the pinned `mattpocock/skills` revision; adapted for this repository's flat skill layout and validator, with review-only boundaries, evidence-backed findings, and no required sub-agent dispatch, HTML/temp-file/browser workflow, code modification, or repository side effects.
 - `retro`: derived from `skills/engineering/retro/SKILL.md` in the pinned upstream revision; preserves session-evidence-based retrospective categories, implementation/review separation, deterministic guardrails for mechanical issues, reviewer standards for judgment, and severity-ordered recommendations. Adapted for user-requested operation, verifiable session-source access, this repository's frontmatter validator, and strict no-mutation, privacy, and authorization boundaries.
+- `pr`: derived from `skills/engineering/pr/SKILL.md` in the pinned upstream revision. Preserves concise PR-body structure, selection and placement of the smallest useful visual (pseudocode, call tree, component tree, file tree, Mermaid, or diff), concrete before/after evidence, one-way/two-way-door reasoning, and blast-radius communication. Adapted to require truthful evidence, concise proportional prose, privacy safeguards, and an explicit boundary between PR description and independent code review.
+
+### Additional attribution — Dex Horthy / Humanlayer
+
+The `pr` skill's Summary visual menu (pseudocode, call trees, component trees, file trees, Mermaid, and diffs) and its visual-placement guidance are adapted from Dex Horthy's `show-me` skill in the Humanlayer project:
+- Author: [Dex Horthy](https://github.com/dexhorthy)
+- Upstream project: [Humanlayer](https://github.com/humanlayer)
+- Source identified by upstream `skills/engineering/pr/CREDITS.md`: [show-me skill](https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md)
+
+This is copied/adapted guidance with attribution, not a runtime dependency. The `pr` skill does not require `show-me` to be installed or invoked.
 
 ### MIT License
 
