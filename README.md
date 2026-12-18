@@ -1,6 +1,6 @@
 # Senior Skills
 
-22 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
+25 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
 
 ## السلاسل الحالية
 - **البيع:** customer-research ← mvp-builder ← pricing-strategist ← offer-builder ← product-description-writer ← landing-page-builder ← meta-ads-copywriter ← follow-up-writer ← analytics-decision
@@ -55,6 +55,13 @@
 | [tdd](skills/tdd/SKILL.md) | تطوير موجّه بالاختبارات عبر واجهات عامة مؤكدة ودورات Red–Green |
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md) | تشخيص الأعطال بالأدلة وإعادة الإنتاج والفرضيات القابلة للاختبار دون إصلاح تلقائي |
 
+### مهارات الهندسة — WP4
+| المهارة | ماذا تفعل |
+|---|---|
+| [research](skills/research/SKILL.md) | بحث موثق بمصادر أولية واستشهادات على مستوى الادعاء وحدود الأدلة |
+| [writing-for-agents](skills/writing-for-agents/SKILL.md) | كتابة تعليمات الوكلاء مع ضبط السياق والتدرج والإكمال |
+| [handoff](skills/handoff/SKILL.md) | تسليم موجز قابل للتنفيذ مع توثيق حداثة الحالة وحماية البيانات |
+
 ## التثبيت
 ### Claude Code
 انسخ مجلدات المهارات من `skills/` إلى `.claude/skills/` في مشروعك.
@@ -67,6 +74,7 @@
 - القالب أداة وليس بوابة. ابدأ من ما يرسله المستخدم، ولا تخترع أرقاماً أو شهادات.
 - مهارات الاستكشاف والتصميم لا تنفذ تغييرات دائمة قبل موافقة المستخدم.
 - وجود مهارة في المستودع لا يعني أن بيئة التشغيل تدعم كل تكامل أو استدعاء لوكيل فرعي.
+- مهارة `writing-for-agents` تتضمن مرجعاً مصاحباً `SKILL-MECHANICS.md` يجب إبقاؤه بجوار ملف المهارة.
 
 ## البنية
 ```
@@ -74,3 +82,5 @@ skills/<skill-name>/SKILL.md
 skills/<skill-name>/<supporting-files>.md
 scripts/validate_skills.py
 ```
+
+تفاصيل التثبيت والتحديث في [docs/installation.md](docs/installation.md). معلومات الإسناد والتراخيص في [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
