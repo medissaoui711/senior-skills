@@ -62,6 +62,11 @@
 | [writing-for-agents](skills/writing-for-agents/SKILL.md) | كتابة تعليمات الوكلاء مع ضبط السياق والتدرج والإكمال |
 | [handoff](skills/handoff/SKILL.md) | تسليم موجز قابل للتنفيذ مع توثيق حداثة الحالة وحماية البيانات |
 
+### مهارة الهندسة — WP5
+| المهارة | ماذا تفعل |
+|---|---|
+| [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) | مراجعة المعمارية واكتشاف الوحدات السطحية والاعتماديات وتقديم توصيات موثقة دون تعديل الكود |
+
 ## التثبيت
 ### Claude Code
 انسخ مجلدات المهارات من `skills/` إلى `.claude/skills/` في مشروعك.
