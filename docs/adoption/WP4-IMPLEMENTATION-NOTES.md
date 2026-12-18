@@ -40,7 +40,17 @@ Preserved concise actionable context transfer, freshness caveats, suggested skil
 Created `THIRD_PARTY_NOTICES.md` with the upstream project URL, pinned commit, adopted-skill inventory and adaptations, and the complete MIT license text and copyright notice from the pinned upstream root LICENSE. Existing root `LICENSE` was not modified.
 
 ## Validation evidence
-Validation commands, exact results, and CI status are to be appended after implementation and CI inspection. Structural validation does not establish behavioral correctness, security, or compatibility with a particular agent runtime.
+- Workflow: [Validate Skills](https://github.com/medissaoui711/senior-skills/actions/runs/50193133535)
+- Event: `push`
+- Commit tested: `4930c695d6779b8002ff4e8ebfd004567e4aa82f`
+- Environment: GitHub-hosted `ubuntu-latest`, CPython `3.12.16`
+- Command: `python scripts/validate_skills.py`
+- Exact output: `OK: 25 skills valid`
+- Workflow conclusion: `success`
+- The validator checks immediate skill-directory presence, required frontmatter shape, directory/name equality, and prohibited name fragments. It does not validate skill behavior, citations, security properties, runtime invocation, or semantic correctness.
+- No separate behavioral, security, or agent-runtime tests were run.
+- `docs/installation.md` was not changed; no separate installation execution test was run.
+- The CI run validates commit `4930c695...`; this notes-only follow-up commit is not part of that run.
 
 ## Scope boundaries
 No validator changes, new validators, WP1–WP3 edits, ITRB records, pull request, merge, or deployment are part of this work.
