@@ -10,6 +10,7 @@ Adopted and adapted skills:
 - `writing-for-agents`: context pointers, context/cognitive load, information hierarchy, progressive disclosure, co-location, completion criteria, splitting, leading words, and pruning; adapted mechanics to this repository's validator and runtime-neutral capabilities.
 - `handoff`: concise transfer, freshness caveats, relevant skill suggestions, artifact references, and redaction; response delivery is default, with file persistence and external transmission gated by explicit authorization.
 - `improve-codebase-architecture`: derived from the upstream architecture-review skill in the pinned `mattpocock/skills` revision; adapted for this repository's flat skill layout and validator, with review-only boundaries, evidence-backed findings, and no required sub-agent dispatch, HTML/temp-file/browser workflow, code modification, or repository side effects.
+- `retro`: derived from `skills/engineering/retro/SKILL.md` in the pinned upstream revision; preserves session-evidence-based retrospective categories, implementation/review separation, deterministic guardrails for mechanical issues, reviewer standards for judgment, and severity-ordered recommendations. Adapted for user-requested operation, verifiable session-source access, this repository's frontmatter validator, and strict no-mutation, privacy, and authorization boundaries.
 
 ### MIT License
 

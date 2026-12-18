@@ -1,6 +1,6 @@
 # Senior Skills
 
-26 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
+27 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
 
 ## السلاسل الحالية
 - **البيع:** customer-research ← mvp-builder ← pricing-strategist ← offer-builder ← product-description-writer ← landing-page-builder ← meta-ads-copywriter ← follow-up-writer ← analytics-decision
@@ -66,6 +66,11 @@
 | المهارة | ماذا تفعل |
 |---|---|
 | [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) | مراجعة المعمارية واكتشاف الوحدات السطحية والاعتماديات وتقديم توصيات موثقة دون تعديل الكود |
+
+### مهارة الهندسة — WP6
+| المهارة | ماذا تفعل |
+|---|---|
+| [retro](skills/retro/SKILL.md) | مراجعة جلسة وكيل البرمجة بناءً على أدلتها واقتراح تحسينات للبيئة والفحوصات دون تعديل الملفات |
 
 ## التثبيت
 ### Claude Code
