@@ -9,6 +9,7 @@ Adopted and adapted skills:
 - `research`: primary-source research, claim-level citations, evidence distinctions, temporal/version context; removed mandatory background-agent dispatch and added untrusted-source, privacy, and verified-persistence safeguards.
 - `writing-for-agents`: context pointers, context/cognitive load, information hierarchy, progressive disclosure, co-location, completion criteria, splitting, leading words, and pruning; adapted mechanics to this repository's validator and runtime-neutral capabilities.
 - `handoff`: concise transfer, freshness caveats, relevant skill suggestions, artifact references, and redaction; response delivery is default, with file persistence and external transmission gated by explicit authorization.
+- `improve-codebase-architecture`: derived from the upstream architecture-review skill in the pinned `mattpocock/skills` revision; adapted for this repository's flat skill layout and validator, with review-only boundaries, evidence-backed findings, and no required sub-agent dispatch, HTML/temp-file/browser workflow, code modification, or repository side effects.
 
 ### MIT License
 

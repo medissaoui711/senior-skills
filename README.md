@@ -1,6 +1,6 @@
 # Senior Skills
 
-25 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
+26 مهارة لـ Claude Code و Codex. نفس ملف SKILL.md يعمل في الاثنين، ويختلف مكان التثبيت فقط.
 
 ## السلاسل الحالية
 - **البيع:** customer-research ← mvp-builder ← pricing-strategist ← offer-builder ← product-description-writer ← landing-page-builder ← meta-ads-copywriter ← follow-up-writer ← analytics-decision
