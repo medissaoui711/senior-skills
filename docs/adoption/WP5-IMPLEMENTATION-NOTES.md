@@ -53,7 +53,17 @@ No companion file was needed. No changes were made to installation documentation
 The existing `THIRD_PARTY_NOTICES.md` already contains the complete MIT license text and original upstream copyright notice for the same pinned upstream project. The upstream license content and copyright were verified against the pinned root `LICENSE`. No additional licensing text was required for this adoption, so the existing notices and root `LICENSE` were left unchanged.
 
 ## Validation evidence
-Structural validator and CI evidence will be appended after the implementation commit and workflow inspection. Structural validation does not prove behavioral correctness, security properties, or compatibility with every agent runtime.
+- Workflow: [Validate Skills](https://github.com/medissaoui711/senior-skills/actions/runs/50269883996)
+- Event: `push`
+- Commit tested: `01a6314394d2ffede3d0e2f87884b17f5a64113a`
+- Environment: GitHub-hosted `ubuntu-latest`, CPython `3.12.16`
+- Exact command: `python scripts/validate_skills.py`
+- Exact output: `OK: 26 skills valid`
+- Exit status: `0` (workflow step and job completed successfully).
+- Workflow conclusion: `success`.
+- The validator checks immediate skill-directory presence, required frontmatter shape, directory/name equality, and prohibited name fragments. It does not validate architectural review behavior, evidence quality, security properties, or compatibility with a particular agent runtime.
+- No separate behavioral, security, or agent-runtime tests were run.
+- The validator ran against implementation commit `01a6314...`. The subsequent notes-only commit records this evidence and is not the commit directly tested by that run.
 
 ## Scope boundaries
 No changes to `main`, WP1–WP4 files, validator, workflow definitions, ITRB records, existing code-reviewer skill, licenses, or third-party notices. No pull request, merge, or deployment.
