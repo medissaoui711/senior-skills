@@ -5,7 +5,8 @@
 - Working branch: `feat/adopt-engineering-skills`
 - Expected and verified starting HEAD: `06600c471d0e356a2cc5fd41be9114a49361bc3c`
 - Expected and verified `main` baseline: `89e67b7b0b3d0b99e1d67dc3a79deea21476c01c`
-- Final HEAD: recorded after the implementation commit is created and branch ref is verified.
+- B02 implementation commit (skill, README, attribution, and these notes): `b85d1a5fb483ff3e223b8d60663a9345da8ec85b`
+- Final branch HEAD is reported in the delivery report. A commit cannot contain its own final SHA in its tree without creating a self-reference; the exact branch HEAD is therefore recorded externally after the ref update.
 - Execution method: GitHub repository operations only; no local clone or working tree.
 
 ## Upstream source and files inspected
@@ -18,7 +19,6 @@
   - `docs/engineering/retro.md`
   - `skills/engineering/retro/agents/openai.yaml`
   - Upstream pinned commit metadata.
-- The upstream skill declares `disable-model-invocation: true`; the upstream agent configuration separately declares `allow_implicit_invocation: false`.
 
 ## Target repository files inspected
 - `README.md`
@@ -79,7 +79,7 @@
 - Existing workflow: `.github/workflows/validate-skills.yml`, triggered on push and pull_request; uses GitHub-hosted `ubuntu-latest`, Python 3.12, and runs the validator.
 - The validator checks skill directory presence, exact required frontmatter shape, directory/name equality, and prohibited name fragments. It does not validate retrospective behavior, source-evidence quality, privacy enforcement, security, or runtime invocation behavior.
 - Relative links are checked separately from the validator.
-- CI run, tested commit, and exact validator output are recorded in the delivery report after the run completes.
+- CI run, tested commit, and exact validator output are recorded in the delivery report after the final branch commit's run completes.
 
 ## Attribution and licensing
 - Added a separate `retro` attribution entry referencing the pinned upstream repository and source path.
